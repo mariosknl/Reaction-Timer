@@ -1629,47 +1629,47 @@
     semver "^7.3.4"
     strip-ansi "^6.0.0"
 
-"@vue/compiler-core@3.5.48":
-  version "3.5.48"
-  resolved "https://registry.yarnpkg.com/@vue/compiler-core/-/compiler-core-3.5.48.tgz#31b891fb996b4ddac62e47d6d9a26987f6bd8fba"
-  integrity sha512-CmXQCSb3UJMwFzkKU1fHj6q/Ab36BsNwfSmeHF1L1DRNVGwkzOhVoIFtNb3oro0E24OoZWKp2mAe/LYi3wPFjg==
+"@vue/compiler-core@3.5.49":
+  version "3.5.49"
+  resolved "https://registry.yarnpkg.com/@vue/compiler-core/-/compiler-core-3.5.49.tgz#d46bb7585ec988ec209615f73017ec5f53668331"
+  integrity sha512-J41dAuwyX0yCQMtQefvxhAR5Jr+Blt6o2OVIk7ilKq+1eE2knS4MHbc3hOblFIG8Nxky6tkm9DdHXzooJk6diA==
   dependencies:
     "@babel/parser" "^7.29.12"
-    "@vue/shared" "3.5.48"
+    "@vue/shared" "3.5.49"
     entities "^7.0.1"
     estree-walker "^2.0.2"
     source-map-js "^1.3.0"
 
-"@vue/compiler-dom@3.5.48":
-  version "3.5.48"
-  resolved "https://registry.yarnpkg.com/@vue/compiler-dom/-/compiler-dom-3.5.48.tgz#99ac12a57d08a08d0fc8f5917ee50055081730db"
-  integrity sha512-KDOIgoJuUh6kyFpNLG7My2dqSZqlPetdjT7sFXa5WjVgWK07DlBDK17gqhb7uct/OEaxDJ9+CbQKVFbmDZiGEQ==
+"@vue/compiler-dom@3.5.49":
+  version "3.5.49"
+  resolved "https://registry.yarnpkg.com/@vue/compiler-dom/-/compiler-dom-3.5.49.tgz#da70e49c7a35aaaeffec52a8f03b90c2b318a885"
+  integrity sha512-yu6wfxHqYtIzbZjDYa2OaWdFIu02Dq3MHC9grs6KWCqQFooIyoUsayaw1/ZxXDSKRO9XHkD5aJN8JZtZrhFJQg==
   dependencies:
-    "@vue/compiler-core" "3.5.48"
-    "@vue/shared" "3.5.48"
+    "@vue/compiler-core" "3.5.49"
+    "@vue/shared" "3.5.49"
 
-"@vue/compiler-sfc@3.5.48":
-  version "3.5.48"
-  resolved "https://registry.yarnpkg.com/@vue/compiler-sfc/-/compiler-sfc-3.5.48.tgz#9f8f32f6714d1df78c0e7eb7b547d00d0f9340cc"
-  integrity sha512-rrjRGfB2DJ46s65ZY7dXjsxaG44inSUEemPYp06WibTFQib8+7lm/eRWuvg5eOT/8+xK/24CFKHg3nihJLvxFQ==
+"@vue/compiler-sfc@3.5.49":
+  version "3.5.49"
+  resolved "https://registry.yarnpkg.com/@vue/compiler-sfc/-/compiler-sfc-3.5.49.tgz#80c34222207e3fd7d1d0bbffdf46324e03c2e058"
+  integrity sha512-lyPyvKadTM0xUVX6tZanOi6mluYRp+uh9l7ru6BfkLq433mZC1iMidiOJNGR+hztIBcuTG/MfPSfkYPQGAafAg==
   dependencies:
     "@babel/parser" "^7.29.12"
-    "@vue/compiler-core" "3.5.48"
-    "@vue/compiler-dom" "3.5.48"
-    "@vue/compiler-ssr" "3.5.48"
-    "@vue/shared" "3.5.48"
+    "@vue/compiler-core" "3.5.49"
+    "@vue/compiler-dom" "3.5.49"
+    "@vue/compiler-ssr" "3.5.49"
+    "@vue/shared" "3.5.49"
     estree-walker "^2.0.2"
     magic-string "^0.30.21"
     postcss "^8.5.32"
     source-map-js "^1.3.0"
 
-"@vue/compiler-ssr@3.5.48":
-  version "3.5.48"
-  resolved "https://registry.yarnpkg.com/@vue/compiler-ssr/-/compiler-ssr-3.5.48.tgz#171318d11f1c0e267c2097c6cf6858ed6806b5ae"
-  integrity sha512-rxudMgbXZf8jf0/mUsCtEZd8i/M12aaShdDArimKTMq52saExdGsCR33yt7ylSJHwDFVF3WZp/IGnfRCAMFN1Q==
+"@vue/compiler-ssr@3.5.49":
+  version "3.5.49"
+  resolved "https://registry.yarnpkg.com/@vue/compiler-ssr/-/compiler-ssr-3.5.49.tgz#4dca574efab120be2f05bae9febe5439e1f49c4c"
+  integrity sha512-CHKscVttNy2VmTAu7RzC9NF9K71kbFhpm3nTscC9aHF8RJ4Z7kJltTLXWmlJbcPkoqoGyjdmbfhuFY8eAibewg==
   dependencies:
-    "@vue/compiler-dom" "3.5.48"
-    "@vue/shared" "3.5.48"
+    "@vue/compiler-dom" "3.5.49"
+    "@vue/shared" "3.5.49"
 
 "@vue/component-compiler-utils@^3.1.0":
   version "3.2.0"
@@ -1703,10 +1703,10 @@
   optionalDependencies:
     prettier "^1.18.2 || ^2.0.0"
 
-"@vue/shared@3.5.48":
-  version "3.5.48"
-  resolved "https://registry.yarnpkg.com/@vue/shared/-/shared-3.5.48.tgz#419ee0e1c0a4d4d3a6e268ea5fb223ad6cd083eb"
-  integrity sha512-ikUHOOKXU+tw2kbPWqEh++rIOXac/ruO7RCEn+iQV0QrtwZUTdBrfmx+i54QyNXLMx5FKxtXcX8jJolwA1WVgw==
+"@vue/shared@3.5.49":
+  version "3.5.49"
+  resolved "https://registry.yarnpkg.com/@vue/shared/-/shared-3.5.49.tgz#6242ae0b7e6ef7812908ceb4e80f1baca7dafe86"
+  integrity sha512-XxgBK8CBq/sUY5Mp7g2HIdYkQMbC4ov3zxIwDMBy6QPU0Qs4YqcamxLL9MBYKbA/NO9bHrQeEkga5Un1SBbRWg==
 
 "@vue/vue-loader-v15@npm:vue-loader@^15.9.7":
   version "15.9.8"
